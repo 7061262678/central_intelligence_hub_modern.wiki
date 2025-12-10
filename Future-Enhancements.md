@@ -1,0 +1,4 @@
+- JWT Authentication
+- Country filters
+- DB Integration
+- Cloud deployment
